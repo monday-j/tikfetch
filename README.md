@@ -2,6 +2,10 @@
 
 Run neofetch on your Tik, kinda. rsc script that emulates a neofetch-style output. Useful for showing system information as well as showing off.
 
+> [!NOTE]
+> This was shamelessly vibecoded using Claude Code.
+
+## Example
 ```
              MMMMMM               core-rtr01
           MMMMMMMMMMMM            ----------
